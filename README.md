@@ -4,7 +4,7 @@ Code, notebooks and datasets for the **Python for Digital Humanities** YouTube c
 
 > Learn Python for text analysis, archives and digital research; no coding experience needed.
 
-**Channel:** [YOUR-YOUTUBE-LINK](https://youtube.com/@pythonfordigitalhumanities) · **Website:** [YOUR-WEBSITE](https://pythonfordh.org)
+**Channel:** [YOUTUBE](https://youtube.com/@pythonfordigitalhumanities) · **Website:** [EBSITE](https://pythonfordh.org)
 
 ---
 
